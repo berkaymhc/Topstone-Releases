@@ -6,9 +6,9 @@
 
 **Topstone** is a lightweight, **Zero-Overwolf / Memory-Injection-Free** Hearthstone deck tracker and companion app for Windows. It runs purely off Blizzard's official local game logs (`Power.log`, `Decks.log`, `LoadingScreen.log`) and includes a **Direct-to-Game Transparent HUD**, **Live Hourly Mulligan & Meta Stats**, **Collection & Arcane Dust Craft Advisor**, **Interactive Turn-by-Turn Replay Viewer**, and **OBS Streamer Studio**.
 
-> ### ⬇️ Download Latest Version (`v1.3.4`)
-> - **[Topstone-Setup-v1.3.4.exe](https://github.com/berkaymhc/Topstone-Releases/releases/latest)** — 1-Click Windows Installer (Recommended)
-> - **[Topstone-v1.3.4-win64-portable.zip](https://github.com/berkaymhc/Topstone-Releases/releases/latest)** — Portable Windows x64 Archive
+> ### ⬇️ Download Latest Version (`v1.3.5`)
+> - **[Topstone-Setup-v1.3.5.exe](https://github.com/berkaymhc/Topstone-Releases/releases/latest)** — 1-Click Windows Installer (Recommended)
+> - **[Topstone-v1.3.5-win64-portable.zip](https://github.com/berkaymhc/Topstone-Releases/releases/latest)** — Portable Windows x64 Archive
 >
 > *No Python, Overwolf, or extra launchers required. New Hearthstone cards, balance patches, live meta decks, and app updates sync automatically inside Topstone.*
 
@@ -27,7 +27,7 @@
 
 ## 🚀 Quick Start
 
-1. Download **`Topstone-Setup-v1.3.4.exe`** from [Releases](https://github.com/berkaymhc/Topstone-Releases/releases/latest) and run it.
+1. Download **`Topstone-Setup-v1.3.5.exe`** from [Releases](https://github.com/berkaymhc/Topstone-Releases/releases/latest) and run it.
 2. Launch **Topstone** from your Desktop or Start Menu — your Hearthstone folder, `log.config`, and language are configured automatically.
 3. Access Settings, Stats/Meta/Craft, Replays, OBS Studio, and 1-click Updates from the Windows **System Tray** icon or the HUD header.
 
